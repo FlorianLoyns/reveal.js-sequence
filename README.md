@@ -121,7 +121,7 @@ Reveal.initialize({
   sequence: {
     why: 'dots',        // 'dots' | 'open' | 'none'
     accent: '#2C4A6E',
-    muted:  '#C3CDD7',
+    muted:  '#C3CCD4',
     line:   '#E7EBEF'
   },
   plugins: [ RevealSequence ]
@@ -166,6 +166,8 @@ Deliberately quiet: no box, no coloured fill, no shadow. In a deck that uses col
 When printing and in the overview the whole sequence is laid out in full: a handout with one visible step would be worthless. Respects `prefers-reduced-motion`. Without JavaScript the steps are plain readable blocks, so nothing is lost.
 
 ## Changelog
+
+**1.1.2** — Colours aligned with the plugin family: default `muted` is `#C3CCD4` (was `#C3CDD7`) and the step numbers on the rail use `#B7C0C9`, the same greys as QuizGrid. No visible change.
 
 **1.1.1** — Print detection unified across the plugin family: every print rule now applies both in the browser print dialog and in reveal’s `?print-pdf` view, so the on-screen preview looks like the PDF; the print view is recognised the same way everywhere (`?print-pdf` or `view: 'print'`).
 
