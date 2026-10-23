@@ -1,5 +1,5 @@
 /*!
- * reveal.js-sequence 1.1.1
+ * reveal.js-sequence 1.1.2
  * Walk a procedure step by step, or a course of events along a real time axis —
  * both from the same markup. Steps advance as native reveal fragments, so the
  * remote, the speaker view and the URL keep working. The reasoning behind each
@@ -67,7 +67,7 @@
     + ".reveal .seq-seg{flex:1;height:2px;background:" + o.line + "}"
     + ".reveal .seq-seg.done{background:" + o.muted + "}"
     + ".reveal .seq-dot{flex:0 0 auto;width:25px;height:25px;border-radius:50%;border:2px solid " + o.line + ";"
-      + "background:#fff;color:#BDC7D1;font-size:13px;font-weight:700;font-family:inherit;padding:0;"
+      + "background:#fff;color:#B7C0C9;font-size:13px;font-weight:700;font-family:inherit;padding:0;"
       + "display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.15s}"
     + ".reveal .seq-dot.done{border-color:" + o.muted + ";background:" + o.muted + ";color:#fff}"
     + ".reveal .seq-dot.now{border-color:" + o.accent + ";background:" + o.accent + ";color:#fff;width:31px;height:31px;font-size:15px}"
@@ -144,7 +144,7 @@
       var o = {
         why: c.why || 'dots',
         accent: c.accent || '#2C4A6E',
-        muted: c.muted || '#C3CDD7',
+        muted: c.muted || '#C3CCD4',
         line: c.line || '#E7EBEF'
       };
       injectCSS(o);
